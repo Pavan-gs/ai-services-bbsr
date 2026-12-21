@@ -1,0 +1,184 @@
+1. Data structures
+2. List comprehensions
+3. break, continue, pass
+4. functional programming --> map, fliter, reduce, 
+generators, decorators, iterators, zip, lambda, enumerate
+5. file handling, try, except, else, finally, exception, raise,
+assert
+6. modules and packages
+7. oops --> class level attributes, object level attributes,
+init as first method and self, inheritance (single, multi
+level, multiple (diamond problem), public, private, and protected
+class, polimorphism, abstraction, mro
+8. Numpy and pandas
+9. Fastapi
+10.sqllite, SQL alchemy --> session, connect
+11.ML --> sklearn
+
+1. EDA, cleaning
+2. x , y
+3. train test split
+4. transform
+5. fit
+6. predict
+7. eval
+
+Regression
+
+Linear --> Regression(OLS), Residuals, R2, Adjusted R2
+Loss fn(MSE), L1, L2, L3, Handling outliers
+Non-linear --> Tree
+Ensemble --> RF
+
+Classification
+
+Linear --> g(e(y)) = b0+b1x1, sigmoid, MLE, AUC
+Non-linear --> Tree, Entropy & IG / gini index/ chi square
+Hyper-parameters, Grid seaD
+
+Standardisation (xi-mean(x))/std(x)
+Normalisation (x-min(x))/max(x)-min(x) (range fn)
+pca,
+sampling(train, test, split, cross validation - kfold, 
+stratified kfold)
+Feature selection --> p-value, select k-best(chi square, lg),
+rfe, extra tree classifier, auc/rocr
+class imbalance --> smote, balance = true
+mlops--> make pipeline/build pipeline, column transformer, imputer
+kmeans --> euclidean distance, elbow method, silhoutte score
+
+Tensors --> tensorflow, keras
+
+ANN
+x,bias, weights, activation fn (relu),output layers(sigmoid, relu, softmax)
+back-propagation, epochs, cost fn, optimisers
+GD, SGD, BGD (momentum, adaptive learning rate(adagrad),
+ADAM, RMSprop)
+history(early-stopping)
+drop out regularisation
+
+CNN
+
+Convolution --> filter/feature detector, feature map, pooling,
+flattened, ann
+object detection --> two stage (rcnn, fast/faster cnns), 
+yolo, segmentation
+rnn, lstm
+
+nlp --> token, stop words, stemming, lemma, ner, pos
+count vectorisor(bow),tfidf 
+static word embedding (word2vec (cbow, skipgram), glove)
+lstm bidirectional
+attention and self attention (k,q,v)
+encoder and decoder models
+transformer --> kqv, multi head attention, cross attention
+bert --> encoder only, mlm, cla, sep, mask
+hugging face transformer --> pipeline
+llm --> 
+prompting
+
+zero, one, few shot, cot, self-consistency prompting
+structure, system, user, assistant
+evaluation --> bleu, rogue
+
+langchain
+=========
+prompt templates, chat prompt templates
+format messages
+output parsers, pydantic structured op
+chains/runnables (LCEL) --> runnable sequential, passthrough
+parallel, lambda, map
+memory --> conversation buffer, window, summary, entity(association,
+resolution)
+
+rag
+===
+loading
+chunking --> recursive char text splitter, token based, markdown,
+semantic, overlap
+vector db's --> chroma, faiss, pgvector
+retrievers --> lexical dense (bm25), semantic search, hybrid,
+mmr
+re-rankers --> rank fusion, mrr, ndcg
+query re-writing
+evaluations --> ground truth(metadata compare chunks with retrived
+results) --> precision@k, recall@k, hitrate
+golden dataset --> generation correctness (bert score)
+fairness, faithfulness, correctness, relevance
+ragas, deepeval
+
+knowledge graph --> extract entities and relationship
+graphdb --> networkx, neo4j, couchdb
+
+tools --> @tools, bind tools
+
+langgraph
+---------
+deterministic, agentic, hybrid
+sequential, parallel(fan-in, fan-out), react, 
+planner & executor, supervisor/specialist, hand-off
+routing
+
+nodes, edges, state, conditional edges, mapping, 
+reducers(add, add messages, custom reducers)
+tool nodes, tool conditions
+checkpointing, error handling(retries, max attempts, recursion)
+langgraph store, fallback
+agent testing, pystest
+
+MLops -->  data leakage, drift
+pipeline, register parameters(backend), artifacts(model, dataset)
+ --> experiment
+yml --> config
+mlflow, az ml
+challenger-champion model
+deployment modes --> blue-green, shadow, canary
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+  
